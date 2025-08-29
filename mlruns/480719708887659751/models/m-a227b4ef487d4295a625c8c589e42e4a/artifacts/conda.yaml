@@ -1,0 +1,13 @@
+channels:
+- conda-forge
+dependencies:
+- python=3.11.13
+- pip
+- pip:
+  - mlflow==3.2.0
+  - cloudpickle==3.1.1
+  - imageclassification==0.1.0
+  - numpy==2.3.2
+  - pandas==2.3.1
+  - torch==2.8.0
+name: mlflow-env

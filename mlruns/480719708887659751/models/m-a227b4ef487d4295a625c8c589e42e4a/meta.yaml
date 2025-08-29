@@ -1,0 +1,10 @@
+artifact_location: /Users/kaushiktd/Projects/ImageClassification/mlruns/480719708887659751/models/m-a227b4ef487d4295a625c8c589e42e4a/artifacts
+creation_timestamp: 1756302959730
+experiment_id: '480719708887659751'
+last_updated_timestamp: 1756302961188
+model_id: m-a227b4ef487d4295a625c8c589e42e4a
+model_type: null
+name: final_model
+source_run_id: d9704f4117b54c49b92fb2090f488466
+status: 2
+status_message: null

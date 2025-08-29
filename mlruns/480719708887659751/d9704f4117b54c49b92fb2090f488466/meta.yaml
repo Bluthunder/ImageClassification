@@ -1,0 +1,14 @@
+artifact_uri: /Users/kaushiktd/Projects/ImageClassification/mlruns/480719708887659751/d9704f4117b54c49b92fb2090f488466/artifacts
+end_time: 1756302961190
+entry_point_name: ''
+experiment_id: '480719708887659751'
+lifecycle_stage: active
+run_id: d9704f4117b54c49b92fb2090f488466
+run_name: merciful-rook-867
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756285653598
+status: 3
+tags: []
+user_id: kaushiktd

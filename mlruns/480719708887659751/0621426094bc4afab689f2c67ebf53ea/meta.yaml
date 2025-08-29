@@ -1,0 +1,14 @@
+artifact_uri: /Users/kaushiktd/Projects/ImageClassification/mlruns/480719708887659751/0621426094bc4afab689f2c67ebf53ea/artifacts
+end_time: 1756281644099
+entry_point_name: ''
+experiment_id: '480719708887659751'
+lifecycle_stage: active
+run_id: 0621426094bc4afab689f2c67ebf53ea
+run_name: bouncy-cod-378
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756280275545
+status: 3
+tags: []
+user_id: kaushiktd

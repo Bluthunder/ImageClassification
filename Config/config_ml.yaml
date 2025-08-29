@@ -1,0 +1,17 @@
+data:
+  train_path: "Data/Fish-vs-Cats/train/"
+  val_path: "Data/Fish-vs-Cats/val/"
+  test_path: "Data/Fish-vs-Cats/test/"
+  batch_size: 64
+  num_workers: 4
+  image_size: [64, 64]
+
+training:
+  epochs: 20
+  learning_rate: 0.001
+  checkpoint_dir: "Models/checkpoints"
+  device: "cuda"  # or "cpu"
+
+model:
+  name: "SimpleNN"
+  num_classes: 2

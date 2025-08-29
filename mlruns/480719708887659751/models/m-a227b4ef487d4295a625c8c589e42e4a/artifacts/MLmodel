@@ -1,0 +1,23 @@
+artifact_path: /Users/kaushiktd/Projects/ImageClassification/mlruns/480719708887659751/models/m-a227b4ef487d4295a625c8c589e42e4a/artifacts
+flavors:
+  python_function:
+    config:
+      device: null
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pytorch
+    pickle_module_name: mlflow.pytorch.pickle_module
+    python_version: 3.11.13
+  pytorch:
+    code: null
+    model_data: data
+    pytorch_version: 2.8.0
+mlflow_version: 3.2.0
+model_id: m-a227b4ef487d4295a625c8c589e42e4a
+model_size_bytes: 4150425
+model_uuid: m-a227b4ef487d4295a625c8c589e42e4a
+prompts: null
+run_id: d9704f4117b54c49b92fb2090f488466
+utc_time_created: '2025-08-27 13:55:59.734838'

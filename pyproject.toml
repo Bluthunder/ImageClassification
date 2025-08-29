@@ -1,0 +1,31 @@
+[project]
+name = "imageclassification"
+version = "0.1.0"
+description = "ML project for imageclassification task to distinguish between cat and fish"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mlflow>=3.2.0",
+    "pillow>=11.3.0",
+    "torch>=2.8.0",
+    "torchvision>=0.23.0",
+    "tensorboard>=2.17.0",
+]
+
+# [tool.uv]
+# Ensures uv uses a local virtual environment
+# venv = ".venv"
+
+[tool.setuptools]
+packages = [ 
+    "Core",
+    "App",
+    "UI",
+    "Data",
+    "Config",
+    "Models"
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
